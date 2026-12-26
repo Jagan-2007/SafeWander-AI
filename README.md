@@ -4,7 +4,9 @@
 SafeWander AI is a smart tourist safety platform designed to improve traveller security through location tracking, environmental risk assessment, geofencing, digital identity verification and emergency assistance.
 
 The platform provides separate interfaces for tourists and authorities to monitor safety conditions and manage incidents.
+## 📸 Project Preview
 
+![SafeWander AI Tourist Dashboard](tourist-dashboard.png)
 ## 🚀 Key Features
 
 ### 1. Tourist Dashboard
